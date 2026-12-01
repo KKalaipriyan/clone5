@@ -1,11 +1,5 @@
 edit 1
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-edit 3
-=======
 edit 2
->>>>>>> a15e564 (save local changes to app.txt)
-=======
-edit 2edit2
->>>>>>> 57d7dea (save local changes to app.txt)
+
+edit 3
